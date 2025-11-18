@@ -1,0 +1,45 @@
+{
+  "name": "ai-localstack-ts-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bootstrap toolchain for local AI-focused TypeScript monorepos.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.base.json",
+    "typecheck": "tsc -p tsconfig.base.json --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --max-warnings=0 --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "download": "tsx scripts/download-models.ts",
+    "prepare": "husky"
+  },
+  "keywords": [
+    "typescript",
+    "pnpm",
+    "monorepo",
+    "ai",
+    "node-llama-cpp"
+  ],
+  "devDependencies": {
+    "@types/node": "22.7.5",
+    "dotenv": "16.4.5",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "eslint": "8.57.0",
+    "@typescript-eslint/parser": "7.18.0",
+    "@typescript-eslint/eslint-plugin": "7.18.0",
+    "eslint-plugin-import": "2.31.0",
+    "eslint-import-resolver-typescript": "3.6.1",
+    "eslint-plugin-promise": "7.1.0",
+    "eslint-config-prettier": "9.1.0",
+    "prettier": "3.3.3",
+    "husky": "9.1.6",
+    "@commitlint/cli": "19.5.0",
+    "@commitlint/config-conventional": "19.5.0"
+  }
+}
