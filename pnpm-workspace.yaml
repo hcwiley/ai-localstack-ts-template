@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+  - servers/*
+  - libs/*
+  - packages/*
+  - tooling/*

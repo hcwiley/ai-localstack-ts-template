@@ -1,0 +1,17 @@
+{
+  "_comment": "Keep editor behavior aligned with the repository linting + formatting stack.",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"
+  },
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "eslint.experimental.useFlatConfig": false,
+  "eslint.validate": ["javascript", "typescript", "json"],
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ]
+}
